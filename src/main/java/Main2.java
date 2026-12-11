@@ -14,7 +14,7 @@ public class Main2 {
      DataSource ds =  DataSourceFactory.getDataSource();
      JdbcService jdbcService = new JdbcService(ds);
      jdbcService.importarMascotasJson();
-        System.out.println(   jdbcService.obtenerImporteTotalPorMascota());
+        System.out.println(   jdbcService.obtenerImporteTotalPorMascota().stream().toList());
 
 
     }
